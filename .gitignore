@@ -1,0 +1,5 @@
+# 大数据文件不入库（如需版本化请用 Git LFS）
+*.json.bak
+__pycache__/
+*.pyc
+.DS_Store
