@@ -320,12 +320,14 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("src")
     ap.add_argument("--out", required=True)
+    ap.add_argument("--seed", type=int, default=20261213,
+                    help="random seed; MUST differ between libraries to avoid cross-library twins")
     args = ap.parse_args()
 
     rows = json.load(open(args.src, encoding="utf-8"))
     if isinstance(rows, dict):
         rows = rows["personas"]
-    rng = random.Random(20261213)
+    rng = random.Random(args.seed)
     out = []
     for p in rows:
         region = p.get("region", "foreign")
