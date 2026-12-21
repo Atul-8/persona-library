@@ -2,6 +2,20 @@
 
 合成受众人物库 + 差异化池 + 生成器 + 硬验收器。用于内容评分（SSR）时以不同受众视角产出反应。
 
+## 被谁使用（关联仓库）
+
+评分流水线仓库：https://github.com/Atul-8/reddit_liver
+
+```powershell
+git clone https://github.com/Atul-8/reddit_liver.git
+git clone https://github.com/Atul-8/persona-library.git   # 与之同级
+# 在 reddit_liver 的 .env 里写:
+# PERSONA_DIR=../persona-library/references
+# PERSONA_LIB=persona-library.json
+```
+
+评分脚本按 `PERSONA_DIR` 读取本仓库 `references/`。
+
 ## 库
 
 | 文件 | 人数 | 说明 |
