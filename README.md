@@ -7,7 +7,7 @@
 > 20,000 general personas (10k foreign + 10k domestic), 6,000 IoT/home-automation personas and
 > 6,000 "AI-police" personas that hunt AI-flavoured prose, plus diversity pools, generators and
 > hard acceptance gates. All personas are procedurally synthesised — none are real people.
-> MIT licensed.
+> Apache-2.0 licensed.
 
 配套评分流水线：[`reddit_liver`](https://github.com/Atul-8/reddit_liver) —— 读本仓库的
 `references/`，让 20,000 个 persona 各自写一条自由文本反应，再用 bge-m3 嵌入投影成 5 点分布。
@@ -184,7 +184,7 @@ docs/              DATA-SCHEMA.md：字段表 + 取值 + 示例
 
 ## 7. 许可与声明
 
-- 代码与数据：**MIT**（见 [LICENSE](LICENSE)）。
+- 代码与数据：**Apache License 2.0**（见 [LICENSE](LICENSE)、[NOTICE](NOTICE)）。
 - **全部 persona 为程序合成的虚构人物**，姓名/年龄/爱好/生活均为随机组合生成的示例，不对应任何真实个人；
   数据中可能出现的观点与措辞只用于模拟受众反应。
 - 引用与致谢：SSR 方法来自 Maier et al. 2025（arXiv:2510.08338）；配套实现见
